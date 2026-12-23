@@ -10,6 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   zego_uikit_prebuilt_live_audio_room: ^3.16.11
+  socket_io_client: ^3.1.6
 
 flutter:
   uses-material-design: true
