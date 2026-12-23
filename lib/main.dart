@@ -106,7 +106,7 @@ class LiveVoiceRoomPage extends StatelessWidget {
     return SafeArea(
       child: ZegoUIKitPrebuiltLiveAudioRoom(
         appID: 141786225, // <-- YAHAN APNA APP ID DALEIN
-        appSign: '55c0a0492f098456cd0fa1a1223907f0224f118f89a6bfbd809f124583c02572, // <-- YAHAN APNA APP SIGN DALEIN
+        appSign: '55c0a0492f098456cd0fa1a1223907f0224f118f89a6bfbd809f124583c02572', // <-- YAHAN APNA APP SIGN DALEIN
         userID: userID,
         userName: userName,
         roomID: roomID,
