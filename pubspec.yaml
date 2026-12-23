@@ -1,0 +1,15 @@
+name: voice_ludo_app
+description: Voice Ludo Party App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  zego_uikit_prebuilt_live_audio_room: ^3.16.12
+
+flutter:
+  uses-material-design: true
